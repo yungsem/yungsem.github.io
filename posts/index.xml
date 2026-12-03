@@ -10,12 +10,12 @@
     <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://yungsem.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AI&amp;机器学习&amp;深度学习&amp;GenAI</title>
+      <title>AI、机器学习、深度学习和 GenAI</title>
       <link>https://yungsem.github.io/posts/ai%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0genai/</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
       <guid>https://yungsem.github.io/posts/ai%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0genai/</guid>
       <description>&lt;p&gt;AI ，机器学习，深度学习和 GenAI 这几个和 AI 相关的概念有什么关系，一张图讲清：&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;alt text&#34; loading=&#34;lazy&#34; src=&#34;./assets/diagram-comparing-ai-ml-deep-learning-gen-ai.avif&#34;&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;img alt=&#34;alt text&#34; loading=&#34;lazy&#34; src=&#34;https://yungsem.github.io/posts/assets/diagram-comparing-ai-ml-deep-learning-gen-ai.avif&#34;&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
