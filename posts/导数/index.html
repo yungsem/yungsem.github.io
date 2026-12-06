@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh" dir="auto" data-theme="light">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>导数 | yungsem</title>
+<meta name="keywords" content="">
+<meta name="description" content="什么是导数
+导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。
+用速度和加速度来理解导数和二阶导数比较合适。">
+<meta name="author" content="">
+<link rel="canonical" href="https://yungsem.github.io/posts/%E5%AF%BC%E6%95%B0/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.1e528c5f235dfe65d79aedb11f6b6c97d2ffe9b5d07510415193b20f6e9e6fec.css" integrity="sha256-HlKMXyNd/mXXmu2xH2tsl9L/6bXQdRBBUZOyD26eb&#43;w=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://yungsem.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://yungsem.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://yungsem.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://yungsem.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://yungsem.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh" href="https://yungsem.github.io/posts/%E5%AF%BC%E6%95%B0/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)'], ['$', '$']],
+      displayMath: [['\\[', '\\]'], ['$$', '$$']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<meta property="og:url" content="https://yungsem.github.io/posts/%E5%AF%BC%E6%95%B0/">
+  <meta property="og:site_name" content="yungsem">
+  <meta property="og:title" content="导数">
+  <meta property="og:description" content="什么是导数 导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。
+用速度和加速度来理解导数和二阶导数比较合适。">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-05T00:00:00+08:00">
+    <meta property="article:modified_time" content="2026-12-05T00:00:00+08:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="导数">
+<meta name="twitter:description" content="什么是导数
+导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。
+用速度和加速度来理解导数和二阶导数比较合适。">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://yungsem.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "导数",
+      "item": "https://yungsem.github.io/posts/%E5%AF%BC%E6%95%B0/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "导数",
+  "name": "导数",
+  "description": "什么是导数 导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。\n用速度和加速度来理解导数和二阶导数比较合适。\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "什么是导数 导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。\n用速度和加速度来理解导数和二阶导数比较合适。\n假设路程随着时间的变化而变化满足以下函数： $$ f(x)=t^2 $$ 那么我们怎样描述这个变化有多快呢？\n求 $f(x)$ 的导数，就是描述上述这个变化有多快，公式如下： $$ f'(x)=\\frac{dy}{dx} $$$$ f'(x)=\\lim_{\\Delta x\\to0}\\frac{f(x+\\Delta x)-f(x)}{\\Delta x} $$这个导数，其实就是速度。为什么就是速度呢？速度的公式： $$ v=\\frac{s}{t} $$ 上面导数的公式可以变形为： $$ f'(x)=\\lim_{\\Delta x\\to0}\\frac{\\Delta f(x)}{\\Delta x} $$ $\\Delta f(x)$ 其实就是移动的路程，$\\Delta x$ 其实就是移动这么多路程消耗的时间，不就是 $\\frac{路程}{时间}$ 吗，也就是速度。\n但是要注意的是，我们平时说的求速度的公式 $v=\\frac{s}{t}$ 是平均速度，严格来讲不是导数。导数是瞬时速度。\n二阶导数 那么什么是二阶导数呢？速度是一阶导数，当我们想要研究速度的变化（注意不是路程了）有多快，就是对速度求导，速度本身是一阶导数，再对速度求导，就是二阶导数。公式如下： $$ f''(x)=\\frac{d^2y}{dx^2} $$$$ f''(x)=\\lim_{h\\to 0}\\frac{f(x+h)-2f(x)+f(x-h)}{h^2} $$这个二阶导数，其实就是加速度。\n总结一下这个例子，一阶导数（速度）就是描述路程变化得有多快，二级导数（加速度）就是描述速度变化的有多快。\n常见函数求导核心公式速查表 函数类型 原函数 \\(f(x)\\) 导数 \\(f'(x)\\) 常数函数 \\(C\\) \\(0\\) 幂函数 \\(x^n\\) \\(nx^{n-1}\\) 平方根函数 \\(\\sqrt{x}\\) \\(\\frac{1}{2\\sqrt{x}}\\) 指数函数 \\(e^x\\) \\(e^x\\) 指数函数 \\(a^x\\) \\(a^x\\ln a\\) 自然对数函数 \\(\\ln x\\) \\(\\frac{1}{x}\\) 对数函数 \\(\\log_a x\\) \\(\\frac{1}{x\\ln a}\\) 正弦函数 \\(\\sin x\\) \\(\\cos x\\) 余弦函数 \\(\\cos x\\) \\(-\\sin x\\) 正切函数 \\(\\tan x\\) \\(\\frac{1}{\\cos^2 x}\\) 余切函数 \\(\\cot x\\) \\(-\\frac{1}{\\sin^2 x}\\) 求导运算法则速查表 法则 数学公式 说明 常数倍法则 \\((af)'=af'\\) 常数可以提到导数外面 加法法则 \\((f+g)'=f'+g'\\) 分别求导后相加 减法法则 \\((f-g)'=f'-g'\\) 分别求导后相减 乘积法则 \\((fg)'=f'g+fg'\\) 前导后不导，加前不导后导 商法则 \\(\\left(\\frac{f}{g}\\right)'=\\frac{f'g-fg'}{g^2}\\) 分子交叉相减，分母平方 链式法则 \\((f(g(x)))'=f'(g(x))g'(x)\\) 外层求导乘以内层求导 ",
+  "wordCount" : "682",
+  "inLanguage": "zh",
+  "datePublished": "2026-12-05T00:00:00+08:00",
+  "dateModified": "2026-12-05T00:00:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://yungsem.github.io/posts/%E5%AF%BC%E6%95%B0/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "yungsem",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://yungsem.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-brand" href="/" accesskey="h"
+            title="yungsem (Alt + H)" aria-label="yungsem">
+            <span class="site-brand__mark" aria-hidden="true">
+                思
+            </span>
+            <span class="site-brand__text">yungsem</span>
+        </a>
+
+        <div class="site-header__right">
+            <nav class="site-nav" id="site-nav" aria-label="主导航">
+                <ul class="site-nav__list">
+                    <li>
+                        <a class="site-nav__link"
+                            href="/">首页</a>
+                    </li>
+                    <li>
+                        <a class="site-nav__link"
+                            href="/archives/">归档</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+<div class="page-scroll">
+        <main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      导数
+    </h1>
+    <div class="post-meta"><span title='2026-12-05 00:00:00 +0800 CST'>2026年12月5日</span>
+
+</div>
+  </header> 
+  <div class="post-content"><h2 id="什么是导数">什么是导数<a hidden class="anchor" aria-hidden="true" href="#什么是导数">#</a></h2>
+<p>导数用于描述变化有多快。所谓的变化，精确的来说，是指一个变量随着另一个变量的变化而发生的变化。在数学上，就是函数。</p>
+<p>用速度和加速度来理解导数和二阶导数比较合适。</p>
+<p>假设<strong>路程随着时间的变化而变化</strong>满足以下函数：
+</p>
+$$
+f(x)=t^2
+$$<p>
+那么我们怎样描述这个变化有多快呢？</p>
+<p>求 $f(x)$ 的导数，就是描述上述这个变化有多快，公式如下：
+</p>
+$$
+f'(x)=\frac{dy}{dx}
+$$$$
+f'(x)=\lim_{\Delta x\to0}\frac{f(x+\Delta x)-f(x)}{\Delta x}
+$$<p>这个导数，其实就是<strong>速度</strong>。为什么就是速度呢？速度的公式：
+</p>
+$$
+v=\frac{s}{t}
+$$<p>
+上面导数的公式可以变形为：
+</p>
+$$
+f'(x)=\lim_{\Delta x\to0}\frac{\Delta f(x)}{\Delta x}
+$$<p>
+$\Delta f(x)$ 其实就是移动的路程，$\Delta x$ 其实就是移动这么多路程消耗的时间，不就是 $\frac{路程}{时间}$ 吗，也就是速度。</p>
+<p>但是要注意的是，我们平时说的求速度的公式 $v=\frac{s}{t}$ 是平均速度，严格来讲不是导数。导数是瞬时速度。</p>
+<h2 id="二阶导数">二阶导数<a hidden class="anchor" aria-hidden="true" href="#二阶导数">#</a></h2>
+<p>那么什么是二阶导数呢？速度是一阶导数，当我们想要研究速度的变化（注意不是路程了）有多快，就是对速度求导，速度本身是一阶导数，再对速度求导，就是二阶导数。公式如下：
+</p>
+$$
+f''(x)=\frac{d^2y}{dx^2}
+$$$$
+f''(x)=\lim_{h\to 0}\frac{f(x+h)-2f(x)+f(x-h)}{h^2}
+$$<p>这个二阶导数，其实就是<strong>加速度</strong>。</p>
+<p>总结一下这个例子，一阶导数（速度）就是描述路程变化得有多快，二级导数（加速度）就是描述速度变化的有多快。</p>
+<h2 id="常见函数求导核心公式速查表">常见函数求导核心公式速查表<a hidden class="anchor" aria-hidden="true" href="#常见函数求导核心公式速查表">#</a></h2>
+<table>
+  <thead>
+      <tr>
+          <th>函数类型</th>
+          <th>原函数 \(f(x)\)</th>
+          <th>导数 \(f'(x)\)</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>常数函数</td>
+          <td>\(C\)</td>
+          <td>\(0\)</td>
+      </tr>
+      <tr>
+          <td>幂函数</td>
+          <td>\(x^n\)</td>
+          <td>\(nx^{n-1}\)</td>
+      </tr>
+      <tr>
+          <td>平方根函数</td>
+          <td>\(\sqrt{x}\)</td>
+          <td>\(\frac{1}{2\sqrt{x}}\)</td>
+      </tr>
+      <tr>
+          <td>指数函数</td>
+          <td>\(e^x\)</td>
+          <td>\(e^x\)</td>
+      </tr>
+      <tr>
+          <td>指数函数</td>
+          <td>\(a^x\)</td>
+          <td>\(a^x\ln a\)</td>
+      </tr>
+      <tr>
+          <td>自然对数函数</td>
+          <td>\(\ln x\)</td>
+          <td>\(\frac{1}{x}\)</td>
+      </tr>
+      <tr>
+          <td>对数函数</td>
+          <td>\(\log_a x\)</td>
+          <td>\(\frac{1}{x\ln a}\)</td>
+      </tr>
+      <tr>
+          <td>正弦函数</td>
+          <td>\(\sin x\)</td>
+          <td>\(\cos x\)</td>
+      </tr>
+      <tr>
+          <td>余弦函数</td>
+          <td>\(\cos x\)</td>
+          <td>\(-\sin x\)</td>
+      </tr>
+      <tr>
+          <td>正切函数</td>
+          <td>\(\tan x\)</td>
+          <td>\(\frac{1}{\cos^2 x}\)</td>
+      </tr>
+      <tr>
+          <td>余切函数</td>
+          <td>\(\cot x\)</td>
+          <td>\(-\frac{1}{\sin^2 x}\)</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="求导运算法则速查表">求导运算法则速查表<a hidden class="anchor" aria-hidden="true" href="#求导运算法则速查表">#</a></h2>
+<table>
+  <thead>
+      <tr>
+          <th>法则</th>
+          <th>数学公式</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>常数倍法则</td>
+          <td>\((af)'=af'\)</td>
+          <td>常数可以提到导数外面</td>
+      </tr>
+      <tr>
+          <td>加法法则</td>
+          <td>\((f+g)'=f'+g'\)</td>
+          <td>分别求导后相加</td>
+      </tr>
+      <tr>
+          <td>减法法则</td>
+          <td>\((f-g)'=f'-g'\)</td>
+          <td>分别求导后相减</td>
+      </tr>
+      <tr>
+          <td>乘积法则</td>
+          <td>\((fg)'=f'g+fg'\)</td>
+          <td>前导后不导，加前不导后导</td>
+      </tr>
+      <tr>
+          <td>商法则</td>
+          <td>\(\left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}\)</td>
+          <td>分子交叉相减，分母平方</td>
+      </tr>
+      <tr>
+          <td>链式法则</td>
+          <td>\((f(g(x)))'=f'(g(x))g'(x)\)</td>
+          <td>外层求导乘以内层求导</td>
+      </tr>
+  </tbody>
+</table>
+
+
+  </div>
+
+  <footer class="post-footer">
+<nav class="paginav post-nav" aria-label="文章导航">
+  <a class="prev post-nav-item" href="https://yungsem.github.io/posts/%E5%81%8F%E5%AF%BC%E6%95%B0/" aria-label="上一篇：偏导数">
+    <span class="post-nav-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M15 18l-6-6 6-6"></path>
+      </svg>
+    </span>
+  </a>
+  <a class="next post-nav-item" href="https://yungsem.github.io/posts/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E5%8F%91%E5%B1%95%E5%8E%86%E5%8F%B2/" aria-label="下一篇：人工智能的发展历史">
+    <span class="post-nav-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M9 6l6 6-6 6"></path>
+      </svg>
+    </span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+        </main>
+        
+<footer class="footer">
+    <span>秋水刻剑</span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var pageScroll = document.querySelector('.page-scroll');
+            var target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+
+            if (id === "top" && pageScroll) {
+                pageScroll.scrollTo({
+                    top: 0,
+                    behavior: reduceMotion ? "auto" : "smooth"
+                });
+            } else if (target && !reduceMotion) {
+                target.scrollIntoView({ behavior: "smooth" });
+            } else if (target) {
+                target.scrollIntoView();
+            }
+
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    var pageScroll = document.querySelector('.page-scroll');
+    var scrollTarget = pageScroll || window;
+    var updateTopLink = function () {
+        var scrollTop = pageScroll
+            ? pageScroll.scrollTop
+            : Math.max(document.body.scrollTop, document.documentElement.scrollTop);
+
+        if (scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+    scrollTarget.addEventListener('scroll', updateTopLink, { passive: true });
+    updateTopLink();
+</script>
+</div>
+</body>
+
+</html>

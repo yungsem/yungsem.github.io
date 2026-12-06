@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh" dir="auto" data-theme="light">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>方向导数 | yungsem</title>
+<meta name="keywords" content="">
+<meta name="description" content="单位方向向量
+我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
+要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+<meta name="author" content="">
+<link rel="canonical" href="https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.1e528c5f235dfe65d79aedb11f6b6c97d2ffe9b5d07510415193b20f6e9e6fec.css" integrity="sha256-HlKMXyNd/mXXmu2xH2tsl9L/6bXQdRBBUZOyD26eb&#43;w=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://yungsem.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://yungsem.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://yungsem.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://yungsem.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://yungsem.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh" href="https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)'], ['$', '$']],
+      displayMath: [['\\[', '\\]'], ['$$', '$$']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<meta property="og:url" content="https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/">
+  <meta property="og:site_name" content="yungsem">
+  <meta property="og:title" content="方向导数">
+  <meta property="og:description" content="单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
+要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-05T00:02:00+08:00">
+    <meta property="article:modified_time" content="2026-12-05T00:02:00+08:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="方向导数">
+<meta name="twitter:description" content="单位方向向量
+我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
+要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://yungsem.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "方向导数",
+      "item": "https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "方向导数",
+  "name": "方向导数",
+  "description": "单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。\n要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。\n要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。\n如下图所示，我要从点 $(1,1)$ 移动到点 $(2,2)$ ，先沿 $x$ 轴移动 1 ，再沿 $y$ 轴移动 1 ，就行了。用向量表示就是：$(1,1)$ ，注意我实际移动的距离是 $\\sqrt{\\Delta x^2+ \\Delta y^2}$ ，也即 $\\sqrt{2}$ 。\n有了上面的基础，再来理解单位方向向量，单位方向向量是指我实际移动的距离是单位 1 ，那么顺着上面的例子，单位方向向量就是：$(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}})$ 。\n因为： $$ (\\frac{1}{\\sqrt{2}})^2+(\\frac{1}{\\sqrt{2}})^2=1 $$方向导数 我们还是用例子来说明是什么是方向导数，它有什么用。\n假设有一个山坡，它的高度由下面的函数决定： $$ z=f(x,y) $$ 如果我们想知道：\n从某个位置出发，沿着某个方向迈出一小步，脚下的海拔会变化多快？\n这就是方向导数研究的问题。\n这里有两个基础条件：\n一个是现在的位置，计为 $(x,y)$ 另一个是行进的方向，用单位方向向量表示，计为 $u=(a,b)$ 。 方向导数的公式是： $$ D_uf=\\frac{\\partial f}{\\partial x}a+\\frac{\\partial f}{\\partial y}b $$我们举一个具体的例子来演示一遍。\n假设山坡的高度的函数是： $$ z=f(x,y)=x^2+y^2 $$ 现在的位置是： $$ (x,y)=(1,2) $$ 沿着右上 $45^\\circ$ 前进的单位方向向量是： $$ u=(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}}) $$ 代入公式计算： $$ \\begin{aligned} D_uf\u0026=2xa+2yb \\\\ \u0026=2\\times\\frac{1}{\\sqrt2}+4\\times\\frac{1}{\\sqrt2} \\\\ \u0026=3{\\sqrt2} \\\\ \u0026\\approx4.24 \\end{aligned} $$所以，沿着右上方45°方向走，海拔的瞬时变化率约为 4.24 。\n",
+  "wordCount" : "565",
+  "inLanguage": "zh",
+  "datePublished": "2026-12-05T00:02:00+08:00",
+  "dateModified": "2026-12-05T00:02:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "yungsem",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://yungsem.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-brand" href="/" accesskey="h"
+            title="yungsem (Alt + H)" aria-label="yungsem">
+            <span class="site-brand__mark" aria-hidden="true">
+                思
+            </span>
+            <span class="site-brand__text">yungsem</span>
+        </a>
+
+        <div class="site-header__right">
+            <nav class="site-nav" id="site-nav" aria-label="主导航">
+                <ul class="site-nav__list">
+                    <li>
+                        <a class="site-nav__link"
+                            href="/">首页</a>
+                    </li>
+                    <li>
+                        <a class="site-nav__link"
+                            href="/archives/">归档</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+<div class="page-scroll">
+        <main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      方向导数
+    </h1>
+    <div class="post-meta"><span title='2026-12-05 00:02:00 +0800 CST'>2026年12月5日</span>
+
+</div>
+  </header> 
+  <div class="post-content"><h2 id="单位方向向量">单位方向向量<a hidden class="anchor" aria-hidden="true" href="#单位方向向量">#</a></h2>
+<p>我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。</p>
+<p>要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。</p>
+<p>如下图所示，我要从点 $(1,1)$ 移动到点 $(2,2)$ ，先沿 $x$ 轴移动 1 ，再沿 $y$ 轴移动 1 ，就行了。用向量表示就是：$(1,1)$ ，注意我实际移动的距离是 $\sqrt{\Delta x^2+ \Delta y^2}$ ，也即 $\sqrt{2}$ 。</p>
+<p><img alt="image-20261205225613938" loading="lazy" src="/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/assets/image-20261205225613938.png"></p>
+<p>有了上面的基础，再来理解单位方向向量，单位方向向量是指我实际移动的距离是单位 1 ，那么顺着上面的例子，单位方向向量就是：$(\frac{1}{\sqrt{2}},\frac{1}{\sqrt{2}})$ 。</p>
+<p>因为：
+</p>
+$$
+(\frac{1}{\sqrt{2}})^2+(\frac{1}{\sqrt{2}})^2=1
+$$<h2 id="方向导数">方向导数<a hidden class="anchor" aria-hidden="true" href="#方向导数">#</a></h2>
+<p>我们还是用例子来说明是什么是方向导数，它有什么用。</p>
+<p>假设有一个山坡，它的高度由下面的函数决定：
+</p>
+$$
+z=f(x,y)
+$$<p>
+如果我们想知道：</p>
+<p><strong>从某个位置出发，沿着某个方向迈出一小步，脚下的海拔会变化多快？</strong></p>
+<p>这就是方向导数研究的问题。</p>
+<p>这里有两个基础条件：</p>
+<ul>
+<li>一个是现在的位置，计为 $(x,y)$</li>
+<li>另一个是行进的方向，用<strong>单位方向向量</strong>表示，计为 $u=(a,b)$ 。</li>
+</ul>
+<p>方向导数的公式是：
+</p>
+$$
+D_uf=\frac{\partial f}{\partial x}a+\frac{\partial f}{\partial y}b
+$$<p>我们举一个具体的例子来演示一遍。</p>
+<p>假设山坡的高度的函数是：
+</p>
+$$
+z=f(x,y)=x^2+y^2
+$$<p>
+现在的位置是：
+</p>
+$$
+(x,y)=(1,2)
+$$<p>
+沿着右上 $45^\circ$ 前进的单位方向向量是：
+</p>
+$$
+u=(\frac{1}{\sqrt{2}},\frac{1}{\sqrt{2}})
+$$<p>
+代入公式计算：
+</p>
+$$
+\begin{aligned}
+D_uf&=2xa+2yb \\
+    &=2\times\frac{1}{\sqrt2}+4\times\frac{1}{\sqrt2} \\
+    &=3{\sqrt2} \\
+    &\approx4.24
+\end{aligned}
+$$<p>所以，沿着右上方45°方向走，海拔的瞬时变化率约为 4.24 。</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+<nav class="paginav post-nav" aria-label="文章导航">
+  <a class="prev post-nav-item" href="https://yungsem.github.io/posts/dairy-20261206/" aria-label="上一篇：12月6日">
+    <span class="post-nav-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M15 18l-6-6 6-6"></path>
+      </svg>
+    </span>
+  </a>
+  <a class="next post-nav-item" href="https://yungsem.github.io/posts/%E5%81%8F%E5%AF%BC%E6%95%B0/" aria-label="下一篇：偏导数">
+    <span class="post-nav-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+        <path d="M9 6l6 6-6 6"></path>
+      </svg>
+    </span>
+  </a>
+</nav>
+
+  </footer>
+</article>
+        </main>
+        
+<footer class="footer">
+    <span>秋水刻剑</span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var pageScroll = document.querySelector('.page-scroll');
+            var target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+
+            if (id === "top" && pageScroll) {
+                pageScroll.scrollTo({
+                    top: 0,
+                    behavior: reduceMotion ? "auto" : "smooth"
+                });
+            } else if (target && !reduceMotion) {
+                target.scrollIntoView({ behavior: "smooth" });
+            } else if (target) {
+                target.scrollIntoView();
+            }
+
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    var pageScroll = document.querySelector('.page-scroll');
+    var scrollTarget = pageScroll || window;
+    var updateTopLink = function () {
+        var scrollTop = pageScroll
+            ? pageScroll.scrollTop
+            : Math.max(document.body.scrollTop, document.documentElement.scrollTop);
+
+        if (scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+    scrollTarget.addEventListener('scroll', updateTopLink, { passive: true });
+    updateTopLink();
+</script>
+</div>
+</body>
+
+</html>
