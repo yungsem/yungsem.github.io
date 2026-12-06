@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://yungsem.github.io/posts/dairy-20261206/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yungsem.github.io/posts/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yungsem.github.io/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yungsem.github.io/categories/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://yungsem.github.io/categories/%E6%97%A5%E8%AE%B0/</loc>
+    <lastmod>2026-12-06T00:00:00+08:00</lastmod>
+  </url><url>
     <loc>https://yungsem.github.io/categories/ai/</loc>
     <lastmod>2026-12-03T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://yungsem.github.io/posts/ai%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0genai/</loc>
-    <lastmod>2026-12-03T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yungsem.github.io/posts/</loc>
-    <lastmod>2026-12-03T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yungsem.github.io/</loc>
-    <lastmod>2026-12-03T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://yungsem.github.io/categories/</loc>
     <lastmod>2026-12-03T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://yungsem.github.io/tags/</loc>
