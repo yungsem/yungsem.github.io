@@ -8,8 +8,8 @@
 <title>方向导数 | yungsem</title>
 <meta name="keywords" content="">
 <meta name="description" content="单位方向向量
-我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
-要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。
+我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。">
 <meta name="author" content="">
 <link rel="canonical" href="https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.1e528c5f235dfe65d79aedb11f6b6c97d2ffe9b5d07510415193b20f6e9e6fec.css" integrity="sha256-HlKMXyNd/mXXmu2xH2tsl9L/6bXQdRBBUZOyD26eb&#43;w=" rel="preload stylesheet" as="style">
@@ -46,8 +46,8 @@
 <meta property="og:url" content="https://yungsem.github.io/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/">
   <meta property="og:site_name" content="yungsem">
   <meta property="og:title" content="方向导数">
-  <meta property="og:description" content="单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
-要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+  <meta property="og:description" content="单位方向向量 单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。
+我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。">
   <meta property="og:locale" content="zh">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
@@ -56,8 +56,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="方向导数">
 <meta name="twitter:description" content="单位方向向量
-我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。
-要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。">
+单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。
+我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。">
 
 
 <script type="application/ld+json">
@@ -86,12 +86,12 @@
   "@type": "BlogPosting",
   "headline": "方向导数",
   "name": "方向导数",
-  "description": "单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。\n要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。\n",
+  "description": "单位方向向量 单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。\n我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。\n",
   "keywords": [
     
   ],
-  "articleBody": "单位方向向量 我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。\n要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。\n如下图所示，我要从点 $(1,1)$ 移动到点 $(2,2)$ ，先沿 $x$ 轴移动 1 ，再沿 $y$ 轴移动 1 ，就行了。用向量表示就是：$(1,1)$ ，注意我实际移动的距离是 $\\sqrt{\\Delta x^2+ \\Delta y^2}$ ，也即 $\\sqrt{2}$ 。\n有了上面的基础，再来理解单位方向向量，单位方向向量是指我实际移动的距离是单位 1 ，那么顺着上面的例子，单位方向向量就是：$(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}})$ 。\n因为： $$ (\\frac{1}{\\sqrt{2}})^2+(\\frac{1}{\\sqrt{2}})^2=1 $$方向导数 我们还是用例子来说明是什么是方向导数，它有什么用。\n假设有一个山坡，它的高度由下面的函数决定： $$ z=f(x,y) $$ 如果我们想知道：\n从某个位置出发，沿着某个方向迈出一小步，脚下的海拔会变化多快？\n这就是方向导数研究的问题。\n这里有两个基础条件：\n一个是现在的位置，计为 $(x,y)$ 另一个是行进的方向，用单位方向向量表示，计为 $u=(a,b)$ 。 方向导数的公式是： $$ D_uf=\\frac{\\partial f}{\\partial x}a+\\frac{\\partial f}{\\partial y}b $$我们举一个具体的例子来演示一遍。\n假设山坡的高度的函数是： $$ z=f(x,y)=x^2+y^2 $$ 现在的位置是： $$ (x,y)=(1,2) $$ 沿着右上 $45^\\circ$ 前进的单位方向向量是： $$ u=(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}}) $$ 代入公式计算： $$ \\begin{aligned} D_uf\u0026=2xa+2yb \\\\ \u0026=2\\times\\frac{1}{\\sqrt2}+4\\times\\frac{1}{\\sqrt2} \\\\ \u0026=3{\\sqrt2} \\\\ \u0026\\approx4.24 \\end{aligned} $$所以，沿着右上方45°方向走，海拔的瞬时变化率约为 4.24 。\n",
-  "wordCount" : "565",
+  "articleBody": "单位方向向量 单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。\n我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。\n要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。\n如下图所示，我要从点 $(1,1)$ 移动到点 $(2,2)$ ，先沿 $x$ 轴移动 1 ，再沿 $y$ 轴移动 1 ，就行了。用向量表示就是：$(1,1)$ ，注意我实际移动的距离是 $\\sqrt{\\Delta x^2+ \\Delta y^2}$ ，也即 $\\sqrt{2}$ 。\n有了上面的基础，再来理解单位方向向量，单位方向向量是指我实际移动的距离是单位 1 ，那么顺着上面的例子，单位方向向量就是：$(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}})$ 。\n因为： $$ (\\frac{1}{\\sqrt{2}})^2+(\\frac{1}{\\sqrt{2}})^2=1 $$方向导数 方向导数有什么用呢？方向导数用于我们输入以下两个条件时，计算出我的原函数的变化率是什么：\n当前位置：$(x,y)$ 实际移动方向且移动距离是单位 1 ，也即单位方向向量： $u=(u1,u2)$ 我们还是用一个例子来理解。\n假设有一个山坡，它的高度函数如下： $$ z=f(x,y)=x^2+y^2 $$ 那么这个函数的方向导数的含以上：从某个位置 $(x,y)$ 出发，沿着某个方向迈出单位 1 的距离，即单位方向向量 $(u1,u2)$，脚下的海拔会变化多快？\n方向导数的公式是： $$ D_uf=\\frac{\\partial f}{\\partial x}a+\\frac{\\partial f}{\\partial y}b $$假设出发的位置是： $$ (x,y)=(1,2) $$ 沿着右上 $45^\\circ$ 前进单位 1 的距离，即单位方向向量是： $$ u=(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}}) $$ 代入公式计算： $$ \\begin{aligned} D_uf\u0026=2xa+2yb \\\\ \u0026=2\\times\\frac{1}{\\sqrt2}+4\\times\\frac{1}{\\sqrt2} \\\\ \u0026=3{\\sqrt2} \\\\ \u0026\\approx4.24 \\end{aligned} $$所以，沿着右上方45°方向走单位 1 的距离，海拔的瞬时变化率约为 4.24 。\n梯度 梯度是函数所有自变量的偏导数组成的向量。\n还是用上面山坡的例子。\n原函数是： $$ z=f(x,y)=x^2+y^2 $$ 对 $x$ 求偏导，得到： $$ \\frac{\\partial f}{\\partial x} $$ 对 $y$ 求偏导，得到： $$ \\frac{\\partial f}{\\partial y} $$ 那么这个函数的梯度是： $$ \\nabla f=(\\frac{\\partial f}{\\partial x},\\frac{\\partial f}{\\partial }) $$ 梯度有什么用呢？\n梯度的方向：函数值增长最快的方向。 梯度的长度：该点沿最陡上升方向的最大变化率。 那么梯度和方向导数有什么关系？\n先回顾一下方向导数： $$ D_{\\boldsymbol u}f = \\frac{\\partial f}{\\partial x}u_1+ \\frac{\\partial f}{\\partial y}u_2 $$梯度： $$ \\nabla f= \\left( \\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y} \\right) $$把它们结合起来，就得到： $$ \\boxed{ D_{\\boldsymbol u}f = \\nabla f\\cdot\\boldsymbol u } $$ \\(\\cdot\\) 表示向量点积。\n$u$ 是单位方向向量\n也就是说：$方向导数 = 梯度向量 · 单位方向向量。$\n为什么把这两个向量点乘，就能得到这个函数沿指定方向移动单位 1 的距离的变化率？\n应该这样理解，梯度表示最陡上升的方向，也就是告诉我们，朝什么方向走，上升是最快的，单位方向向量是我实际走的方向，为什么要向量相乘，是因为我实际走的方向，投影的话，只有一部分落到梯度上去，所有要相乘。相乘就能得到函数在我实际移动方向上的变化率。\n",
+  "wordCount" : "1040",
   "inLanguage": "zh",
   "datePublished": "2026-12-05T00:02:00+08:00",
   "dateModified": "2026-12-05T00:02:00+08:00",
@@ -150,8 +150,9 @@
 
 </div>
   </header> 
-  <div class="post-content"><h2 id="单位方向向量">单位方向向量<a hidden class="anchor" aria-hidden="true" href="#单位方向向量">#</a></h2>
-<p>我们用二维的向量来理解这个概念，比较容易理解。n 维的可以以此类推。下面所说的向量，都是指二维向量。</p>
+  <div class="post-content"><h3 id="单位方向向量">单位方向向量<a hidden class="anchor" aria-hidden="true" href="#单位方向向量">#</a></h3>
+<p>单位方向向量用来干什么？单位方向向量用来表示朝某个具体的方向移动，且移动了单位 1 的距离。</p>
+<p>我们用二维的向量来理解这个概念，比较容易理解。$n$ 维的可以以此类推。下面所说的向量，都是指二维向量。</p>
 <p>要理解单位方向向量，先要理解向量。向量是什么？向量表示在平面坐标轴上从一个坐标到达另一个坐标要走的方向和距离。</p>
 <p>如下图所示，我要从点 $(1,1)$ 移动到点 $(2,2)$ ，先沿 $x$ 轴移动 1 ，再沿 $y$ 轴移动 1 ，就行了。用向量表示就是：$(1,1)$ ，注意我实际移动的距离是 $\sqrt{\Delta x^2+ \Delta y^2}$ ，也即 $\sqrt{2}$ 。</p>
 <p><img alt="image-20261205225613938" loading="lazy" src="/posts/%E6%96%B9%E5%90%91%E5%AF%BC%E6%95%B0/assets/image-20261205225613938.png"></p>
@@ -160,37 +161,29 @@
 </p>
 $$
 (\frac{1}{\sqrt{2}})^2+(\frac{1}{\sqrt{2}})^2=1
-$$<h2 id="方向导数">方向导数<a hidden class="anchor" aria-hidden="true" href="#方向导数">#</a></h2>
-<p>我们还是用例子来说明是什么是方向导数，它有什么用。</p>
-<p>假设有一个山坡，它的高度由下面的函数决定：
-</p>
-$$
-z=f(x,y)
-$$<p>
-如果我们想知道：</p>
-<p><strong>从某个位置出发，沿着某个方向迈出一小步，脚下的海拔会变化多快？</strong></p>
-<p>这就是方向导数研究的问题。</p>
-<p>这里有两个基础条件：</p>
+$$<h3 id="方向导数">方向导数<a hidden class="anchor" aria-hidden="true" href="#方向导数">#</a></h3>
+<p>方向导数有什么用呢？方向导数用于我们输入以下两个条件时，计算出我的原函数的变化率是什么：</p>
 <ul>
-<li>一个是现在的位置，计为 $(x,y)$</li>
-<li>另一个是行进的方向，用<strong>单位方向向量</strong>表示，计为 $u=(a,b)$ 。</li>
+<li>当前位置：$(x,y)$</li>
+<li>实际移动方向且移动距离是单位 1 ，也即单位方向向量： $u=(u1,u2)$</li>
 </ul>
-<p>方向导数的公式是：
-</p>
-$$
-D_uf=\frac{\partial f}{\partial x}a+\frac{\partial f}{\partial y}b
-$$<p>我们举一个具体的例子来演示一遍。</p>
-<p>假设山坡的高度的函数是：
+<p>我们还是用一个例子来理解。</p>
+<p>假设有一个山坡，它的高度函数如下：
 </p>
 $$
 z=f(x,y)=x^2+y^2
 $$<p>
-现在的位置是：
+那么这个函数的方向导数的含以上：从某个位置 $(x,y)$ 出发，沿着某个方向迈出单位 1 的距离，即单位方向向量 $(u1,u2)$，脚下的海拔会变化多快？</p>
+<p>方向导数的公式是：
+</p>
+$$
+D_uf=\frac{\partial f}{\partial x}a+\frac{\partial f}{\partial y}b
+$$<p>假设出发的位置是：
 </p>
 $$
 (x,y)=(1,2)
 $$<p>
-沿着右上 $45^\circ$ 前进的单位方向向量是：
+沿着右上 $45^\circ$ 前进单位 1 的距离，即单位方向向量是：
 </p>
 $$
 u=(\frac{1}{\sqrt{2}},\frac{1}{\sqrt{2}})
@@ -204,7 +197,59 @@ D_uf&=2xa+2yb \\
     &=3{\sqrt2} \\
     &\approx4.24
 \end{aligned}
-$$<p>所以，沿着右上方45°方向走，海拔的瞬时变化率约为 4.24 。</p>
+$$<p>所以，沿着右上方45°方向走单位 1 的距离，海拔的瞬时变化率约为 4.24 。</p>
+<h3 id="梯度">梯度<a hidden class="anchor" aria-hidden="true" href="#梯度">#</a></h3>
+<p>梯度是函数所有自变量的偏导数组成的向量。</p>
+<p>还是用上面山坡的例子。</p>
+<p>原函数是：
+</p>
+$$
+z=f(x,y)=x^2+y^2
+$$<p>
+对 $x$ 求偏导，得到：
+</p>
+$$
+\frac{\partial f}{\partial x}
+$$<p>
+对 $y$ 求偏导，得到：
+</p>
+$$
+\frac{\partial f}{\partial y}
+$$<p>
+那么这个函数的梯度是：
+</p>
+$$
+\nabla f=(\frac{\partial f}{\partial x},\frac{\partial f}{\partial })
+$$<p>
+梯度有什么用呢？</p>
+<ul>
+<li>梯度的方向：函数值增长最快的方向。</li>
+<li>梯度的长度：该点沿最陡上升方向的最大变化率。</li>
+</ul>
+<p><strong>那么梯度和方向导数有什么关系？</strong></p>
+<p>先回顾一下方向导数：
+</p>
+$$
+ D_{\boldsymbol u}f = \frac{\partial f}{\partial x}u_1+ \frac{\partial f}{\partial y}u_2 
+$$<p>梯度：
+</p>
+$$
+ \nabla f= \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right) 
+$$<p>把它们结合起来，就得到：
+</p>
+$$
+\boxed{ D_{\boldsymbol u}f = \nabla f\cdot\boldsymbol u }
+$$<ul>
+<li>
+<p>\(\cdot\) 表示向量点积。</p>
+</li>
+<li>
+<p>$u$ 是单位方向向量</p>
+</li>
+</ul>
+<p>也就是说：$方向导数 = 梯度向量 · 单位方向向量。$</p>
+<p><strong>为什么把这两个向量点乘，就能得到这个函数沿指定方向移动单位 1 的距离的变化率？</strong></p>
+<p>应该这样理解，梯度表示最陡上升的方向，也就是告诉我们，朝什么方向走，上升是最快的，单位方向向量是我实际走的方向，为什么要向量相乘，是因为我实际走的方向，投影的话，只有一部分落到梯度上去，所有要相乘。相乘就能得到函数在我实际移动方向上的变化率。</p>
 
 
   </div>
